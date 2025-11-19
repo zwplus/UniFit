@@ -3,7 +3,7 @@
 <div align="center">
 
 [![arXiv](https://img.shields.io/badge/arXiv-2511.XXXXX-b31b1b.svg)](https://arxiv.org/abs/2502.XXXXX)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/your-username/UniFit)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/zwplus/UniFit)
 [![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](./LICENSE)
 
 </div>
@@ -40,7 +40,7 @@ Image-based virtual try-on (VTON) aims to synthesize photorealistic images of a 
 Coming soon. ...
 <!-- 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/your-username/UniFit.git
+    git clone https://github.com/zwplus/UniFit.git
     cd UniFit
     ``` -->
 
