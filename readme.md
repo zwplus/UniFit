@@ -71,8 +71,6 @@ Coming soon. We will provide weights for both SD3.5 and Flux.1 based models.
 
 
 
-Please ensure you comply with the licenses of the base models when using UniFit.
-
 ## 🙏 Acknowledgement
 Our code is modified based on [Diffusers](https://github.com/huggingface/diffusers). We use [Stable Diffusion 3.5 Medium](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) and [
 FLUX.1-Fill-dev](https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev) as the base model. We adopt [
