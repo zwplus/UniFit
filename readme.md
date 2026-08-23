@@ -2,10 +2,20 @@
 
 
 
-📄 [arXiv](https://arxiv.org/abs/2511.15831)<br>
-🤗 [Hugging Face](https://huggingface.co/zwpro/UniFit)<br>
-📜 [License](./LICENSE)
-
+<div align="center">
+  <a href="https://arxiv.org/abs/2511.15831" style="margin: 0 2px;">
+    <img src="https://img.shields.io/badge/arXiv-2511.15831-red?style=flat&logo=arxiv&logoColor=white" alt="arXiv">
+  </a>
+  <a href="https://huggingface.co/zwpro/UniFit" style="margin: 0 2px;">
+    <img src="https://img.shields.io/badge/HuggingFace-UniFit-orange?style=flat&logo=huggingface&logoColor=white" alt="Hugging Face">
+  </a>
+  <a href="https://github.com/zwplus/UniFit" style="margin: 0 2px;">
+    <img src="https://img.shields.io/badge/GitHub-Repo-blue?style=flat&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="./LICENSE" style="margin: 0 2px;">
+    <img src="https://img.shields.io/badge/License-CC_BY--NC--SA--4.0-lightgreen?style=flat&logo=creativecommons&logoColor=white" alt="License">
+  </a>
+</div>
 
 
 This repository provides **Flux.1 Fill** inference for UniFit.
