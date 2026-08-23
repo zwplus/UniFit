@@ -2,9 +2,9 @@
 
 
 
-[arXiv](https://arxiv.org/abs/2511.15831)
-[Hugging Face](https://huggingface.co/zwpro/UniFit)
-[License](./LICENSE)
+📄 [arXiv](https://arxiv.org/abs/2511.15831)<br>
+🤗 [Hugging Face](https://huggingface.co/zwpro/UniFit)<br>
+📜 [License](./LICENSE)
 
 
 
