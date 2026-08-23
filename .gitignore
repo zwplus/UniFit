@@ -17,14 +17,12 @@ venv/
 .DS_Store
 
 # Models and checkpoints
+ckpt/
 *.pth
 *.pt
 *.ckpt
 *.safetensors
 *.bin
 
-# Outputs
-output/
-results/
-logs/
-
+# Env
+.venv/
